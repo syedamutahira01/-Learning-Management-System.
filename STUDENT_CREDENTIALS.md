@@ -1,0 +1,66 @@
+# Student Logins (60 students)
+
+Each student has an individual password. Defined in `server/db/setup.js` (`STUDENT_PASSWORDS`).
+
+| # | Name | Email | Password |
+|---|---|---|---|
+| 1 | Ali Khan | ali@student.uni.edu | Ali#2951 |
+| 2 | Fatima Noor | fatima@student.uni.edu | Fatima#6234 |
+| 3 | Hamza Sheikh | hamza@student.uni.edu | Hamza#9233 |
+| 4 | Zainab Malik | zainab@student.uni.edu | Zainab#9385 |
+| 5 | Usman Tariq | usman@student.uni.edu | Usman#2681 |
+| 6 | Ayesha Siddique | ayesha@student.uni.edu | Ayesha#4658 |
+| 7 | Hassan Raza | hassan@student.uni.edu | Hassan#7891 |
+| 8 | Maryam Aslam | maryam@student.uni.edu | Maryam#9975 |
+| 9 | Bilawal Shah | bilawal@student.uni.edu | Bilawal#9042 |
+| 10 | Sara Hussain | sara@student.uni.edu | Sara#8226 |
+| 11 | Omar Farooq | omar@student.uni.edu | Omar#4931 |
+| 12 | Iqra Javed | iqra@student.uni.edu | Iqra#1041 |
+| 13 | Danish Memon | danish@student.uni.edu | Danish#2322 |
+| 14 | Mahnoor Baloch | mahnoor@student.uni.edu | Mahnoor#2814 |
+| 15 | Saad Ansari | saad@student.uni.edu | Saad#5706 |
+| 16 | Laiba Chaudhry | laiba@student.uni.edu | Laiba#2606 |
+| 17 | Talha Mirza | talha@student.uni.edu | Talha#8367 |
+| 18 | Hina Abbasi | hina@student.uni.edu | Hina#1188 |
+| 19 | Faizan Soomro | faizan@student.uni.edu | Faizan#9032 |
+| 20 | Noor Fatima | noor@student.uni.edu | Noor#6148 |
+| 21 | Rehan Qazi | rehan@student.uni.edu | Rehan#4444 |
+| 22 | Sidra Naveed | sidra@student.uni.edu | Sidra#7508 |
+| 23 | Arslan Butt | arslan@student.uni.edu | Arslan#5120 |
+| 24 | Komal Rajput | komal@student.uni.edu | Komal#6696 |
+| 25 | Junaid Lashari | junaid@student.uni.edu | Junaid#6843 |
+| 26 | Amna Bhatti | amna@student.uni.edu | Amna#7166 |
+| 27 | Waqas Leghari | waqas@student.uni.edu | Waqas#9414 |
+| 28 | Rimsha Khoso | rimsha@student.uni.edu | Rimsha#2250 |
+| 29 | Shayan Dahri | shayan@student.uni.edu | Shayan#6577 |
+| 30 | Dua Zehra | dua@student.uni.edu | Dua#2469 |
+| 31 | Adeel Rauf | adeel@student.uni.edu | Adeel#5140 |
+| 32 | Kiran Zahid | kiran@student.uni.edu | Kiran#6339 |
+| 33 | Zeeshan Haider | zeeshan@student.uni.edu | Zeeshan#4232 |
+| 34 | Bushra Anwar | bushra@student.uni.edu | Bushra#4940 |
+| 35 | Moiz Ansari | moiz@student.uni.edu | Moiz#4164 |
+| 36 | Anum Tahir | anum@student.uni.edu | Anum#2885 |
+| 37 | Rizwan Gul | rizwan@student.uni.edu | Rizwan#5789 |
+| 38 | Samina Yousuf | samina@student.uni.edu | Samina#8802 |
+| 39 | Daniyal Hashmi | daniyal@student.uni.edu | Daniyal#4896 |
+| 40 | Eman Sheikh | eman@student.uni.edu | Eman#3383 |
+| 41 | Fahad Mustafa | fahad@student.uni.edu | Fahad#9202 |
+| 42 | Areeba Khan | areeba@student.uni.edu | Areeba#1039 |
+| 43 | Taha Siddiqui | taha@student.uni.edu | Taha#5586 |
+| 44 | Nimra Saleem | nimra@student.uni.edu | Nimra#1464 |
+| 45 | Yasir Hameed | yasir@student.uni.edu | Yasir#9145 |
+| 46 | Mehwish Ali | mehwish@student.uni.edu | Mehwish#3829 |
+| 47 | Shahzaib Memon | shahzaib@student.uni.edu | Shahzaib#4133 |
+| 48 | Alina Rehman | alina@student.uni.edu | Alina#9311 |
+| 49 | Osama Baig | osama@student.uni.edu | Osama#7366 |
+| 50 | Sumaiya Qureshi | sumaiya@student.uni.edu | Sumaiya#3996 |
+| 51 | Haris Lodhi | haris@student.uni.edu | Haris#6431 |
+| 52 | Tooba Kamal | tooba@student.uni.edu | Tooba#6267 |
+| 53 | Ibrahim Zafar | ibrahim@student.uni.edu | Ibrahim#2921 |
+| 54 | Khadija Nasir | khadija@student.uni.edu | Khadija#2428 |
+| 55 | Salman Pervez | salman@student.uni.edu | Salman#5265 |
+| 56 | Aiman Rizvi | aiman@student.uni.edu | Aiman#9748 |
+| 57 | Owais Khattak | owais@student.uni.edu | Owais#8694 |
+| 58 | Zara Mansoor | zara@student.uni.edu | Zara#4358 |
+| 59 | Ammar Yaseen | ammar@student.uni.edu | Ammar#4696 |
+| 60 | Hafsa Bukhari | hafsa@student.uni.edu | Hafsa#4140 |
